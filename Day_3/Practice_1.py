@@ -107,14 +107,14 @@ for char in var1:
 '''
 
 #frequency of char
-
+'''
 freq={}
 for char in var1:
     if char in freq:
         freq[char]+=1
     else:
         freq[char]=1
-print(freq)
+print(freq)'''
 
 #string concatination
 ''''

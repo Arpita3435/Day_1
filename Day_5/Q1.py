@@ -139,7 +139,7 @@ pythonuser_profile = {
     "verified": True,
     "_debug": "test"
 }
-
+'''
 
 for key in ["password", "temp_token"]:
     if key in pythonuser_profile:
@@ -147,4 +147,4 @@ for key in ["password", "temp_token"]:
 for item, ch in list(pythonuser_profile.items()):
     if item[0] == "_":
         del pythonuser_profile[item]
-print(pythonuser_profile)
+print(pythonuser_profile)'''
